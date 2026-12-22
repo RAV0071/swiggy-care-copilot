@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.DS_Store
+data/processed/benchmark_input.csv
+data/processed/benchmark_output.csv
+data/processed/parity_input.csv
+data/processed/parity_output.csv
+data/processed/test_batch.csv
+data/processed/test_batch_predictions.csv
